@@ -13,3 +13,10 @@
 | Pop | Can cause stack underflow     |
 | isempty         |      |
 | isfull        |     | 
+
+Examples 
+- Undo ◀️ 
+- String Reverse ⏪ 
+- Recursion 🔁 
+- Parenthesis
+- Towers Of Hanoi
